@@ -1,0 +1,97 @@
+{
+  "accounts": {
+    "ACC001": {
+      "account_id": "ACC001",
+      "account_holder": "John Smith",
+      "email": "john.smith@email.com",
+      "account_status": "active"
+    },
+    "ACC002": {
+      "account_id": "ACC002",
+      "account_holder": "Sarah Johnson",
+      "email": "sarah.j@email.com",
+      "account_status": "active"
+    }
+  },
+  "phone_lines": {
+    "555-0101": {
+      "phone_number": "555-0101",
+      "account_id": "ACC001",
+      "line_status": "active",
+      "current_plan": "Magenta",
+      "monthly_cost": 70.00
+    },
+    "555-0102": {
+      "phone_number": "555-0102",
+      "account_id": "ACC001",
+      "line_status": "active",
+      "current_plan": "Magenta MAX",
+      "monthly_cost": 85.00
+    },
+    "555-0201": {
+      "phone_number": "555-0201",
+      "account_id": "ACC002",
+      "line_status": "active",
+      "current_plan": "Essentials",
+      "monthly_cost": 60.00
+    }
+  },
+  "data_usage": {
+    "555-0101": {
+      "current_month": {
+        "used_gb": 15.5,
+        "limit_gb": 50,
+        "period": "Feb 2026"
+      },
+      "last_month": {
+        "used_gb": 42.3,
+        "limit_gb": 50,
+        "period": "Jan 2026"
+      }
+    },
+    "555-0102": {
+      "current_month": {
+        "used_gb": 78.2,
+        "limit_gb": 100,
+        "period": "Feb 2026"
+      },
+      "last_month": {
+        "used_gb": 95.6,
+        "limit_gb": 100,
+        "period": "Jan 2026"
+      }
+    },
+    "555-0201": {
+      "current_month": {
+        "used_gb": 8.1,
+        "limit_gb": 30,
+        "period": "Feb 2026"
+      },
+      "last_month": {
+        "used_gb": 25.7,
+        "limit_gb": 30,
+        "period": "Jan 2026"
+      }
+    }
+  },
+  "available_plans": {
+    "Essentials": {
+      "name": "Essentials",
+      "data_limit_gb": 30,
+      "monthly_cost": 60.00,
+      "features": ["Unlimited talk & text", "30GB high-speed data"]
+    },
+    "Magenta": {
+      "name": "Magenta",
+      "data_limit_gb": 50,
+      "monthly_cost": 70.00,
+      "features": ["Unlimited talk & text", "50GB premium data", "Netflix Basic included"]
+    },
+    "Magenta MAX": {
+      "name": "Magenta MAX",
+      "data_limit_gb": 100,
+      "monthly_cost": 85.00,
+      "features": ["Unlimited talk & text", "100GB premium data", "Netflix Standard included", "40GB mobile hotspot"]
+    }
+  }
+}

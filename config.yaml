@@ -1,0 +1,25 @@
+# Configuration for T-Mobile AI Agent
+
+# Ollama settings
+ollama:
+  base_url: "http://localhost:11434"
+  model: "llama3.1"
+  temperature: 0.7
+
+# Agent behavior
+agent:
+  max_escalation_flags: 5
+  nlu_confidence_threshold: 0.6
+
+# Mock database
+database:
+  data_file: "src/database/data.json"
+
+# RAG (Retrieval-Augmented Generation)
+rag:
+  enabled: true
+  persist_dir: "src/rag/chroma_store"   # Where ChromaDB stores its index on disk
+  knowledge_dir: "src/knowledge"         # Where .md knowledge base files live
+  embedding_model: "nomic-embed-text"    # Ollama model used for embeddings
+  n_results: 3                           # Max chunks to retrieve per query
+  relevance_threshold: 0.7               # Max cosine distance (lower = more strict)
